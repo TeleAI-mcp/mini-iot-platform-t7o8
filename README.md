@@ -1,2 +1,3 @@
-# mini-iot-platform-t7o8
+# Mini Iot Platform T7O8
+
 A repository to test GitHub automation for issue management.
